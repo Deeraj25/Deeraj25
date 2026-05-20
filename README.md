@@ -25,7 +25,7 @@ Currently focused on expanding my skills in AI/ML, cybersecurity, and cloud tech
 
 ### 🔍 Spam Detection App
 An NLP-based spam classifier that detects spam messages using machine learning techniques.  
-Built with Python, Scikit-learn, and NLTK. (Lost the repo)
+Built with Python, Scikit-learn, and NLTK. 
 
 ---
 
