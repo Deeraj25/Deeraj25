@@ -15,7 +15,7 @@ Currently focused on expanding my skills in AI/ML, cybersecurity, and cloud tech
 ## 🛠️ Tech Stack
 
 **Languages:** Python, JavaScript (learning)  
-**AI/ML:** Scikit-learn, NLTK, Pandas, NumPy (learning) 
+**AI/ML:** (Scikit-learn, NLTK, Pandas, NumPy) (learning) 
 **Tools:** Git, GitHub, VS Code  (learning)
 **OS:** Windows, Linux (learning)
 
