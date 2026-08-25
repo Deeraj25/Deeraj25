@@ -1,4 +1,4 @@
-# Hi, I'm Deeraj Kumar 👋
+# Hi, I'm Deeraj👋
 
 🎯 Aspiring AI & Software Engineer | Python Developer | Future CS Graduate
 
