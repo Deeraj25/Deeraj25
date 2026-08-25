@@ -27,6 +27,10 @@ Currently focused on expanding my skills in AI/ML, cybersecurity, and cloud tech
 An NLP-based spam classifier that detects spam messages using machine learning techniques.  
 Built with Python, Scikit-learn, and NLTK. 
 
+### 10 Minutes Ambulance Service
+An NLP and Python based program which uses real time tracking and artificial intelligence to provide 10 minutes ambulance service for public.
+Built with Node, Python 
+
 ---
 
 ## 📈 Currently Learning
